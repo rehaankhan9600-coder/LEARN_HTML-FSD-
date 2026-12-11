@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Day 2 - Text, Links and Lists</title>
+</head>
+<body>
+    <h1>About Me</h1>
+    <h2>Shaik Rehaan</h2>
+    <p>I am a <b>Computer Science</b> student at <i>KL University</i>.</p>
+
+    <h2>What I Have Learnt</h2>
+    <ul>
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>JavaScript</li>
+        <li>Java</li>
+    </ul>
+
+    <h2>My Daily Plan</h2>
+    <ol>
+        <li>Learn something new</li>
+        <li>Practice it</li>
+        <li>Push to GitHub</li>
+    </ol>
+
+    <h2>My Links</h2>
+    <a href="https://github.com/rehaankhan9600-coder" target="_blank">My GitHub</a>
+</body>
+</html>
